@@ -3,7 +3,7 @@
 # Downloads the code into ~/.rydspine/app, installs its packages, then runs the setup wizard (src/setup.ts).
 # RYDSPINE_SOURCE=<local checkout> installs from a folder instead of GitHub; RYDSPINE_HOME moves ~/.rydspine.
 set -e
-REPO="${RYDSPINE_REPO:-ryderdinh/rydspine-mcp}"
+REPO="${RYDSPINE_REPO:-rydlands/rydspine-mcp}"
 REF="${RYDSPINE_REF:-main}"
 BASE="${RYDSPINE_HOME:-$HOME/.rydspine}"
 APP="$BASE/app"

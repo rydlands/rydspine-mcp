@@ -3,7 +3,7 @@ rem rydspine installer for Windows: double-click it. Downloads the code into %US
 rem installs its packages, then runs the setup wizard (src\setup.ts). Needs Windows 10+ (curl and tar built in).
 chcp 65001 >nul
 setlocal
-if "%RYDSPINE_REPO%"=="" set "RYDSPINE_REPO=ryderdinh/rydspine-mcp"
+if "%RYDSPINE_REPO%"=="" set "RYDSPINE_REPO=rydlands/rydspine-mcp"
 if "%RYDSPINE_REF%"=="" set "RYDSPINE_REF=main"
 if "%RYDSPINE_HOME%"=="" set "RYDSPINE_HOME=%USERPROFILE%\.rydspine"
 set "APP=%RYDSPINE_HOME%\app"

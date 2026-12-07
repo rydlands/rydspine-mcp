@@ -1,7 +1,7 @@
 <h1 align="center">rydspine</h1>
 
 <p align="center">
-  <b>Rig and animate Spine 4.3 skeletons by asking your AI.</b><br>
+  <b>Rig and animate Spine 4.3 skeletons from a PSD or separate images.</b><br>
   An MCP server that turns PSDs, PNG parts or a flat picture into bones, meshes, constraints and animations,<br>
   and checks every edit with its own Spine 4.3 pose engine.
 </p>
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ryderdinh.github.io/rydspine-mcp/"><b>Install</b></a> ·
+  <a href="https://rydlands.github.io/rydspine-mcp/"><b>Install</b></a> ·
   <a href="TOOLS.md">Tool reference</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="CONTRIBUTING.md">Contributing</a> ·
@@ -53,7 +53,7 @@ Rigging a 2D character in Spine takes hours of placing bones, weighting meshes a
 
 ### Installer (macOS, Windows)
 
-Download the installer from the [install page](https://ryderdinh.github.io/rydspine-mcp/) and double-click it. It needs [Node.js 20+](https://nodejs.org), downloads rydspine into `~/.rydspine/app` and connects it to the apps it finds: Claude Code (with the rigging skill), Claude Desktop and Codex. Run it again to update.
+Download the installer from the [install page](https://rydlands.github.io/rydspine-mcp/) and double-click it. It needs [Node.js 20+](https://nodejs.org), downloads rydspine into `~/.rydspine/app` and connects it to the apps it finds: Claude Code (with the rigging skill), Claude Desktop and Codex. Run it again to update.
 
 ### From source
 
