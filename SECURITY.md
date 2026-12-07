@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please do not open a public issue for security problems. Report them privately through GitHub: [Report a vulnerability](https://github.com/ryderdinh/rydspine-mcp/security/advisories/new). Include what you found, how to reproduce it and what an attacker could do with it. You should get a reply within a week.
+Please do not open a public issue for security problems. Report them privately through GitHub: [Report a vulnerability](https://github.com/rydlands/rydspine-mcp/security/advisories/new). Include what you found, how to reproduce it and what an attacker could do with it. You should get a reply within a week.
 
 Only the latest version on `main` is supported; fixes are not backported.
 

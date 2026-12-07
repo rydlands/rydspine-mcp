@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ryderdinh/rydspine-mcp/actions/workflows/test.yml"><img alt="Tests" src="https://github.com/ryderdinh/rydspine-mcp/actions/workflows/test.yml/badge.svg"></a>
+  <a href="https://github.com/rydlands/rydspine-mcp/actions/workflows/test.yml"><img alt="Tests" src="https://github.com/rydlands/rydspine-mcp/actions/workflows/test.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Spine 4.3" src="https://img.shields.io/badge/Spine-4.3-ff4000.svg">
   <img alt="Node 20+" src="https://img.shields.io/badge/node-%E2%89%A520-339933.svg">
@@ -58,7 +58,7 @@ Download the installer from the [install page](https://ryderdinh.github.io/rydsp
 ### From source
 
 ```bash
-git clone https://github.com/ryderdinh/rydspine-mcp
+git clone https://github.com/rydlands/rydspine-mcp
 cd rydspine-mcp
 npm install
 npx playwright install chromium   # optional: PNG previews

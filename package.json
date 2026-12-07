@@ -7,11 +7,11 @@
   "author": "Ryder Dinh",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ryderdinh/rydspine-mcp.git"
+    "url": "git+https://github.com/rydlands/rydspine-mcp.git"
   },
-  "homepage": "https://github.com/ryderdinh/rydspine-mcp#readme",
+  "homepage": "https://github.com/rydlands/rydspine-mcp#readme",
   "bugs": {
-    "url": "https://github.com/ryderdinh/rydspine-mcp/issues"
+    "url": "https://github.com/rydlands/rydspine-mcp/issues"
   },
   "keywords": [
     "mcp",

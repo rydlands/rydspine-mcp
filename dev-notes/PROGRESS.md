@@ -97,7 +97,7 @@ Update this file after each piece of work. Detailed plan: `PLAN.md`. Requirement
 - Tests: 23 passing.
 
 ### 2026-10-31
-- Merged the previous batch into `main` ([ryderdinh/rydspine-mcp#1](https://github.com/ryderdinh/rydspine-mcp/pull/1)); continuing on a new branch off `main`.
+- Merged the previous batch into `main` ([ryderdinh/rydspine-mcp#1](https://github.com/rydlands/rydspine-mcp/pull/1)); continuing on a new branch off `main`.
 - Checked the chest's glow in the player: not a bug. The color reaches bright yellow at its peak; the earlier screenshot just caught it while fading.
 - `validate` detects mesh deformation while animations play:
   - flipped triangles are errors; squashed below 15% or stretched over 6× are warnings;
@@ -109,7 +109,7 @@ Update this file after each piece of work. Detailed plan: `PLAN.md`. Requirement
 - Tests: 27 passing.
 
 ### 2026-10-31 (cont.)
-- Merged the previous batch ([ryderdinh/rydspine-mcp#2](https://github.com/ryderdinh/rydspine-mcp/pull/2)).
+- Merged the previous batch ([ryderdinh/rydspine-mcp#2](https://github.com/rydlands/rydspine-mcp/pull/2)).
 - `project_import` reads binary `.skel` files:
   - uses the Spine runtime's reader, then converts the data back into 4.3 JSON;
   - curves are recovered exactly from the runtime's sample points;
@@ -122,13 +122,13 @@ Update this file after each piece of work. Detailed plan: `PLAN.md`. Requirement
 - Tests: 30 passing.
 
 ### 2026-10-31 (cont. 2)
-- Merged the previous batch ([ryderdinh/rydspine-mcp#3](https://github.com/ryderdinh/rydspine-mcp/pull/3)).
+- Merged the previous batch ([ryderdinh/rydspine-mcp#3](https://github.com/rydlands/rydspine-mcp/pull/3)).
 - `export` includes an `images/` folder next to the JSON file, so the Spine Editor (Import Data) finds the images.
 - The user imported `hero.json` into Spine Editor 4.3.26: success, images and bones in place. Only a version mismatch warning (the file said 4.3.75-beta) → default version changed to 4.3.26.
 - Tests: 30 passing.
 
 ### 2026-10-31 (cont. 3)
-- Merged the previous batch ([ryderdinh/rydspine-mcp#4](https://github.com/ryderdinh/rydspine-mcp/pull/4), [ryderdinh/rydspine-mcp#5](https://github.com/ryderdinh/rydspine-mcp/pull/5)).
+- Merged the previous batch ([ryderdinh/rydspine-mcp#4](https://github.com/rydlands/rydspine-mcp/pull/4), [ryderdinh/rydspine-mcp#5](https://github.com/rydlands/rydspine-mcp/pull/5)).
 - Ran the real Spine Editor 4.3.26 Professional in the cloud:
   - the launcher is downloaded from the user's license page and activated with `SPINE_ACTIVATION_CODE`; the code is never printed and is in no file of the repo or results;
   - needs network access to `*.esotericsoftware.com` (activation API and editor download servers), and `x11-xserver-utils` (libxrandr) installed so Spine can render under Xvfb.

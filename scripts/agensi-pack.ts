@@ -20,7 +20,7 @@ export const SKILL_NAME = "rydspine-rigging";
 
 /** URLs the package may mention, each with the reason a reviewer will want to see. */
 export const ALLOWED_URLS: Record<string, string> = {
-	"https://github.com/ryderdinh/rydspine-mcp": "where the free rydspine MCP server this skill needs is installed from",
+	"https://github.com/rydlands/rydspine-mcp": "where the free rydspine MCP server this skill needs is installed from",
 	"https://esotericsoftware.com/spine-purchase": "the Spine license users need to ship the output with the Spine Runtimes",
 };
 
